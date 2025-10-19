@@ -1,3 +1,7 @@
 a[href^="https"] {
   color: red;
 }
+
+.holder ul + p {
+  font-size: 24px;
+}
